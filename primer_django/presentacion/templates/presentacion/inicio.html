@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Presentación</title>
+    <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+</head>
+<body>
+
+    <div class="contenedor">
+        <img src="{% static 'images/foto.jpg' %}" alt="Mi foto" class="avatar">
+
+        <h1>¡Hola! Soy <span class="nombre">Alexia Maldonado</span></h1>
+        <p class="titulo">Estudiante de Ingeniería en sistemas computacionales</p>
+
+        <hr>
+
+        <section class="seccion">
+            <h2>Sobre mí</h2>
+            <p>
+                Soy estudiante universitaria con interés en el desarrollo de software y la creación de proyectos web y móviles. Me gusta aprender cosas nuevas relacionadas con la programación, especialmente en tecnologías como Python, Django, Laravel y Android Studio.
+            </p>
+            <p>
+                Actualmente estoy en proceso de formación, trabajando en proyectos académicos donde puedo aplicar lo que aprendo y mejorar mis habilidades como desarrolladora. Me considero una persona creativa, responsable y con muchas ganas de seguir creciendo en el área tecnológica.
+            </p>
+        </section>
+
+        <section class="seccion">
+            <h2>Hobbies</h2>
+            <div class="hobbies">
+                <span class="badge">Diseñar interfaces y experimentar con estilos visuales</span>
+                <span class="badge">Jugar videojuegos en mi tiempo libre</span>
+                <span class="badge">Pasar tiempo con mis mascotas</span>
+                <span class="badge">Escuchar música</span>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <h2>Contacto</h2>
+            <p>📧 maldonadoalexia349@gmail.com</p>
+            <p>📞 9562-6670</p>
+        </section>
+    </div>
+
+</body>
+</html>
